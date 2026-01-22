@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@media print {
+  body { background: white; }
+  .pdf-page {
+    box-shadow: none;
+    margin: 0;
+    page-break-after: always;
+  }
+  .pdf-page:last-child {
+    page-break-after: auto;
+  }
+}
